@@ -29,5 +29,3 @@ Los archivos están numerados en el mismo orden en que aparecen en el reporte.
 
 8. **`08_movilidad_nivel_atencion_y_factores.ipynb`**  
    Desglose de la movilidad por nivel de atención hospitalaria (primero, segundo y tercer nivel) y modelo de regresión logística (odds ratios) para identificar qué entidades y diagnósticos concentran la atención fuera del estado de residencia.
-
-Para crearlo y recuperar la carpeta `notebooks` al mismo tiempo: en la raíz de GitHub ve a **Add file** > **Create new file**, escribe `notebooks/README.md` en el campo de nombre, pega el texto y haz **Commit changes**. Después entras a `notebooks` y subes los 8 archivos `.ipynb`.
